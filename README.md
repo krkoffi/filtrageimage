@@ -60,3 +60,7 @@ Les filtres sont comparés à `scipy.ndimage`, le SSIM à scikit-image. Les test
 ## Image d'exemple
 
 `images/astronaute.png` est la photo de l'astronaute Eileen Collins prise par la NASA, du domaine public, distribuée avec scikit-image. Elle remplace l'image « Lena » du TP d'origine (voir `AUDIT.md`).
+
+## Licence
+
+Code sous licence MIT, voir `LICENSE`. La photo `images/astronaute.png` reste dans le domaine public.
