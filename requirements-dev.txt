@@ -1,6 +1,6 @@
 -r requirements.txt
 pytest>=8
 scipy>=1.11
-scikit-image>=0.22
+scikit-image>=0.26.0
 nbconvert>=7
 ipykernel>=6
